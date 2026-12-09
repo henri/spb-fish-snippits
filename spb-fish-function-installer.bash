@@ -35,6 +35,7 @@
 # version 2.6 - added spb-update.bash fish auto-completions
 # version 2.7 - bug fixes
 # version 2.8 - added rotten tomatoes to the mix
+# version 2.9 - added brave talk fish function
 
 
 # configuration
@@ -66,6 +67,7 @@ spb-google-ai.fish
 spb-imdb.fish
 spb-rotten-tomatoes.fish
 spb-wikipedia.fish
+spb-brave-talk.fish
 "
 
 # special symbold
