@@ -27,9 +27,9 @@ function spb-brave-talk
             set --erase argv[1]
         end
     )
-   spb "https://talk.brave.com/" $urls
-end 
-funcsave spb-brave-talk
+    spb $urls https://talk.brave.com
+end
+
 
 # usage example to open new brave talk session with default browser
 # spb-brave-talk
