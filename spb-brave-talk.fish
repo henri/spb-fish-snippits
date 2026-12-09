@@ -22,16 +22,12 @@ function spb-brave-talk
                 case  '--standard' '--quite' '--quiet' '--verbose' '--about' '--licence'
                     echo "$argv[1]"
                 case '*'
-                    echo (echo "https://talk.brave.com/")
-                    set url_count (math $url_count + 1)
+                    echo "$argv[1]"
             end
             set --erase argv[1]
         end
-        if test $url_count -eq 0
-            echo "https://talk.brave.com/"
-        end
     )
-   spb $urls
+   spb "https://talk.brave.com/" $urls
 end 
 funcsave spb-brave-talk
 
